@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Lab3_fanada" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Lab3_fanada" parent="Base.Theme.Lab3_fanada" />
+
+    <!-- ADD THESE TWO STYLES -->
+    <style name="Theme.Lab3_fanada.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.Lab3_fanada.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+</resources>
